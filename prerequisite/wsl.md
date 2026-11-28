@@ -56,3 +56,23 @@ sudo apt update && sudo apt upgrade -y
 > ```bash
 > exit
 > ```
+
+## Visual Studio Code
+To setup Visual Studio Code to run in WSL
+1. Open Visual Studio Code
+2. Go to Extenstions
+3. Install WSL extension
+4. You might be asked to restart the extensions or Visual Studio Code, do it
+
+To Open WSL instance in Visual Studio Code
+1. Open Visual Studio Code
+2. Select "Open a Remote Window" located in the bottom left corner
+3. Select "Connect to WSL"
+
+To Open WSL instance in Visual Studio Code from WSL itself
+1. Open WSL instance
+2. Navigate to the folder where you want Visual Studio Code to run (using "cd")
+3. Run the following command
+```bash
+code .
+```

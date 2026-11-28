@@ -63,7 +63,7 @@ print("Hello, World")
 
 ## Windows Subsystem for Linux
 
-1. Install WSL in Windows
+1. [Install WSL in Windows](prerequisite/wsl.md)
 2. Open PowerShell
 3. Start a WSL instance
 ```ps

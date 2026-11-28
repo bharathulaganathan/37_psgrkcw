@@ -29,4 +29,5 @@ winget install Microsoft.VisualStudioCode
 1. Open Visual Studio Code
 2. Navigate to Extensions Tab (Ctrl + Shift + X)
 3. Search and install the required extensions
+
 Recommended to install the official Python extension by Microsoft ([link](https://marketplace.visualstudio.com/items?itemName=ms-python.python)]

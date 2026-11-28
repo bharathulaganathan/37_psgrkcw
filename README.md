@@ -2,7 +2,7 @@
 
 ## Prerequisite
 
-1. Code Editor (Visual Studio Code recommended)
-2. Python:
+1. Code Editor ([Visual Studio Code](prerequisite/visual_studio_code.md) recommended)
+2. [Python](prerequisite/python.md):
    - In Windows, or
-   - In WSL (Windows Subsystem for Linux)
+   - In [Windows Subsystem for Linux (WSL)](prerequisite/wsl.md)

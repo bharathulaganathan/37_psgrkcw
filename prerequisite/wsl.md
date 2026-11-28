@@ -46,8 +46,7 @@ sudo apt update && sudo apt upgrade -y
 ```
 
 > [!NOTE]
-> The recommended method to run WSL hereafter will be the following
-> Open PowerShell and enter the following command
+> The recommended method to run WSL hereafter will be to open PowerShell and enter the following command
 > ```ps
 > wsl
 > ```

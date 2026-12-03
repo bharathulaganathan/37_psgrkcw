@@ -1,0 +1,5 @@
+print("I am inevitable.")
+print("I am inevitable.")
+print("I am inevitable.")
+print("I am inevitable.")
+print("I am inevitable.")

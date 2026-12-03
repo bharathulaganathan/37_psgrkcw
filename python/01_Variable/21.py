@@ -1,0 +1,1 @@
+print(input("Give me a Super Hero: ").strip().title())

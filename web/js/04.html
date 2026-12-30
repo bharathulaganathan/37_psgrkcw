@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Greet</title>
+        <script>
+            document.addEventListener('DOMContentLoaded', function() {
+                let form = document.querySelector('form');
+                form.addEventListener('submit', function(e) {
+                    let input = document.querySelector('#name');
+                    let name = input.value;
+                    if (name) {
+                        alert('Hello, ' + name);
+                    }
+                    else {
+                        alert('Hello!')
+                    }
+                });
+            });
+        </script>
+    </head>
+    <body>
+        <form>
+            <input id="name" type="text" placeholder="Name" name="name">
+            <input type="submit">
+        </form>
+    </body>
+</html>

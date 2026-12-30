@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Greet</title>
+        <script>
+            document.addEventListener('DOMContentLoaded', function() {
+                const task_list = document.querySelector('ul');
+                const form = document.querySelector('form');
+                const submit = document.querySelector('#submit');
+                submit.disabled = true;
+                let user_input = document.querySelector('#new_task')
+                user_input.addEventListener('keyup', function() {
+                    if (user_input.value.length > 0) {
+                        submit.disabled = false;
+                    } else {
+                        submit.disabled = true;
+                    }
+                })
+                form.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    let new_task = document.createElement('li');
+                    new_task.innerHTML = user_input.value;
+                    task_list.append(new_task);
+                    user_input.value = '';
+                    submit.disabled = true;
+                })
+            });
+        </script>
+    </head>
+    <body>
+        <h1>TODO Application</h1>
+        <form>
+            <input id="new_task" type="text" placeholder="Task to add">
+            <input id="submit" type="submit">
+        </form>
+        <h2>Pending Tasks:</h2>
+        <ul>
+        </ul>
+    </body>
+</html>

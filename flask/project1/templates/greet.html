@@ -1,0 +1,18 @@
+{% extends "layout.html" %}
+
+{% block body %}
+        <p>Welcome
+                {% if human %} 
+                        {{human}}
+                {% else %}
+                        Stranger
+                {% endif %}
+
+                {% if age %} 
+                        aged {{age}}
+                {% endif %}
+        .</p>
+        {% if password %}
+        <p>Secret passwords is: {{password}}</p>
+        {% endif %}
+{% endblock %}

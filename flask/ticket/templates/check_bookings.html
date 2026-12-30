@@ -1,0 +1,21 @@
+{% extends "layout.html" %}
+
+{% block body %}
+    <a href="/">Booking Ticket</a>
+    <table>
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Movie</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for booking in bookings %}
+            <tr>
+                <td>{{ booking["name"] }}</td>
+                <td>{{ booking["movie"] }}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+{% endblock %}
